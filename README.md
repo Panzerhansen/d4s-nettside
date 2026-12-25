@@ -1,26 +1,27 @@
 # D4S - test av ny nettside
 
-Klikkbar prototype av et designforslag for Design4Sport (d4s.no). Dette er ikke den offisielle nettsiden.
+Klikkbart designforslag for Design4Sport (d4s.no). Dette er ikke den offisielle nettsiden.
 
-- 52 sider i én fil, `index.html`, uten rammeverk
-- Bildene ligger i `img/`
+**Se siden:** https://panzerhansen.github.io/d4s-nettside/
+
+- 54 sider, hver med egen adresse, tittel, beskrivelse og delingsbilde
+- Rene HTML-filer uten rammeverk, med ett felles stilark og ett skript
+- Strukturerte data: Organization, BreadcrumbList, FAQPage, Article og Service
 - Skjemaet sender ingenting
-- Siden er merket `noindex`, så søkemotorer skal ikke ta den med
-- Felt merket `[Sven bekrefter]` er ikke avklart
-
-## Se siden
-
-Last ned repoet og åpne `index.html` i nettleseren.
+- Alle sidene er merket `noindex`. Den må fjernes, og adressene i `BASE` byttes, når siden skal ut på d4s.no
 
 ## Endre innhold
 
-Tekst og design ligger i `kilde/`. Bygg på nytt slik:
+Alt ligger i `kilde/`. Bygg på nytt slik (krever Python, Playwright og Chrome):
 
     cd kilde
-    python3 build.py
+    python3 build.py .. --og
 
 | Fil | Innhold |
 |---|---|
-| `tpl.html` | Design, meny, fargevelger og tegninger |
-| `d.json` | Tekst på sidene |
+| `tpl.html` | Design, tegninger, meny og fargevelger |
+| `d.json` | Grunntekst på sidene |
+| `edit.py` | Justeringer av tekst, nye sider og beskrivelser |
 | `guides.py` | Guidene etter idrett |
+
+Skriftene Saira Condensed og Schibsted Grotesk er lisensiert under SIL Open Font License.

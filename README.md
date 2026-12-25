@@ -10,6 +10,13 @@ Klikkbart designforslag for Design4Sport (d4s.no). Dette er ikke den offisielle 
 - Skjemaet sender ingenting
 - Alle sidene er merket `noindex`. Den må fjernes, og adressene i `BASE` byttes, når siden skal ut på d4s.no
 
+## Stetind Profil
+
+Designforslag for søstersiden stetindprofil.no ligger i `stetindprofil/`: https://panzerhansen.github.io/d4s-nettside/stetindprofil/
+
+- 51 sider, med en egen landingsside for hvert produktområde og katalogene i tillegg
+- Bygges fra `kilde/stetind/` med `python3 build.py ../../stetindprofil --og`
+
 ## Endre innhold
 
 Alt ligger i `kilde/`. Bygg på nytt slik (krever Python, Playwright og Chrome):
